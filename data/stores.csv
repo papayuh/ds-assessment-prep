@@ -1,0 +1,13 @@
+store_id,region,store_format,opened_date
+101,South,supercenter,2010-03-01
+102,South,neighborhood,2015-06-15
+103,South,supercenter,2008-11-01
+104,West,supercenter,2012-04-20
+105,West,neighborhood,2019-09-09
+106,West,supercenter,2011-01-10
+107,Midwest,supercenter,2009-07-07
+108,Midwest,neighborhood,2018-02-14
+109,Northeast,supercenter,2013-05-05
+110,Northeast,neighborhood,2020-10-01
+111,South,neighborhood,2023-03-15
+112,West,supercenter,2016-08-08
